@@ -1328,6 +1328,14 @@ body.dark-mode #projects .project-card h3 {
     color: #876b78;
     line-height: 1.8;
 }
+#certificates .certificate-card img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
 
 body.dark-mode #certificates {
     background: linear-gradient(135deg,#211b20,#392b35);
@@ -1555,4 +1563,12 @@ body.dark-mode .contact-form-card h3 {
     .contact-container {
         grid-template-columns: 1fr;
     }
+}
+.profile-photo {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 20px auto;
 }
